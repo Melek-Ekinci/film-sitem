@@ -7,7 +7,7 @@ body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: #0b2563; /* Koyu arka plan */
-  color: lab(92.45% -1.81 -7.76);            /* Açık metin rengi */
+  color: #e2e8f0; /* Açık metin rengi */     
   line-height: 1.6;
 }
 
